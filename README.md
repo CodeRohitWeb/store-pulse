@@ -36,3 +36,5 @@ Application runs on http://localhost:5000 by default.
 MIT License
 
 <!-- API endpoints docs -->
+
+<!-- Setup commands -->
